@@ -39,6 +39,9 @@ I forked the repo https://github.com/angular/angular to my Github boroshs.
 ***
 
 ## STEPs 4 & 5
+4.	Create the Github repository.
+5.	Save the Colab notebook in your Github repository. 
+
 (STEPs 5 & 6) I summarized my activities for this ICP in local repo Web_ICP1/README.md and elaborated on them in this Wiki page.
 <br/><br/>
 
