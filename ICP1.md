@@ -38,13 +38,16 @@ I did as directed and also created column-specific DataFrames.
 ## STEPs 4 & 5 Create the Github repository. Save the Colab notebook in your Github repository. 
 
 I made the directory structure after making a repo and cloning to my local machine.
+
 ![](https://github.com/boroshs/BigData_ICPs/blob/master/ICP1/Documentation/4.png)
 <br/><br/>
 
 I added files to the local repo.
+
 ![](https://github.com/boroshs/BigData_ICPs/blob/master/ICP1/Documentation/4.1.png)
 <br/><br/>
 
 I added, committed, and pushed changes from local repo to remote. I added final screenshots to remote and pulled from local to synch.
+
 ![](https://github.com/boroshs/BigData_ICPs/blob/master/ICP1/Documentation/4.2.png)
 <br/><br/>
