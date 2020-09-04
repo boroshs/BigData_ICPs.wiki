@@ -1,4 +1,4 @@
-Video Link - https://youtu.be/
+Video Link - https://youtu.be/oEt2EQdvRpY
 
 # SETUP
 
