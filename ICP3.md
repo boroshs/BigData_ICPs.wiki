@@ -1,56 +1,95 @@
-Video Link - https://youtu.be/oEt2EQdvRpY
-
-# SETUP
-
-#
-I downloaded the input file **icp2.txt**, uploaded the data to my google drive, and mounted my google drive so that I would have access to the txt file in my Colab Notebook **Code_ICP2.ipynb**. Here is the code for the Google Drive mounting:
-#
-![](https://github.com/UMKC-APL-BigDataAnalytics/icp-2-boroshs/blob/master/Documentation/setup.png)
-
-<br/><br/>
-
-#
-I installed and imported dependencies in order to be able to use Spark and initiated a SparkSession and SparkContext. Here is the code:
-#
-![](https://github.com/UMKC-APL-BigDataAnalytics/icp-2-boroshs/blob/master/Documentation/setup2.png)
+Video Link - https://youtu.be/
 
 ***
 
-# FORMATTING
+# PART1: THE INPUT DATA
 
 #
-In the Colab notebook, I changed the input **icp2.txt** file so that doing the subsequent task would be easier, creating a new file **icp2_formatted.txt**. Here is the code:
+In the Colab notebook, I read the csv file, which has tweets and a positive/0 or negative/1 label, into a dataframe, _Data_.
 #
-![](https://github.com/UMKC-APL-BigDataAnalytics/icp-2-boroshs/blob/master/Documentation/format.png)
-
-<br/><br/>
-
-#
-Here is a snapshot of **icp2_formatted.txt**, the result of the code:
-#
-![](https://github.com/UMKC-APL-BigDataAnalytics/icp-2-boroshs/blob/master/Documentation/format2.png)
+![](https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/1.png)
 
 ***
 
-# SPARK TASK
+# PART2: DATA CLEANING & PREPROCESSING
 
 #
-In the Colab notebook, I used **icp2_formatted.txt** as the input. Using textFile(), I created a RDD **txt** and did a groupBy() operation on it to group the words in **txt** by their first letter. I formatted and wrote this to the output file **output.txt**. Here is the code:
+In the Colab notebook, I first extracted the tweets column from Data as _text_ and made its data type string.
 #
-![](https://github.com/UMKC-APL-BigDataAnalytics/icp-2-boroshs/blob/master/Documentation/task.png)
+![](https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/2.png)
 
 <br/><br/>
 
 #
-Here is part of resulting **output.txt**:
+I then used lambda functions and loops to 1) remove the punctuation in each tweet using regex to produce _no_punc_ list and 2) tokenized each tweet and removed the stop words to produce _clean_words_ list. I had difficulty figuring out input for _word_tokenize_ function due to syntax errors that I made because I was unfamiliar with it. I thought it was great that _word_tokenize_ removed the whitespace/double-spacing that remained after I removed punctuation with regex. In the future, I will look into using a function from nltk to do data cleaning instead of regex.
 #
-![](https://github.com/UMKC-APL-BigDataAnalytics/icp-2-boroshs/blob/master/Documentation/task2.png)
+![](https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/2.2.png)
+
+***
+
+# PART3: FEATURE ENGINEERING
+
+#
+In
+#
+![](https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/3.png)
+
+<br/><br/>
+
+#
+In
+#
+![](https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/3.1.png)
+
+<br/><br/>
+
+#
+In
+#
+![](https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/3.2.png)
+
+<br/><br/>
+
+#
+In
+#
+![](https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/3.3.png)
+
+<br/><br/>
+
+#
+In
+#
+![](https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/3.4.png)
+
+***
+
+# PART4: TRAINING AND EVALUATION OF CLASSIFIER
+
+#
+In
+#
+![](https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/4.png)
+
+<br/><br/>
+
+#
+In
+#
+![](https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/4.2.png)
+
+<br/><br/>
+
+#
+In
+#
+![](https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/5.png)
 
 ***
 
 # SUBMISSION
 
 #
-I cloned the repo https://github.com/UMKC-APL-BigDataAnalytics/icp-2-boroshs to my local computer. I added **Code_ICP2.ipynb**, **icp2_formatted.txt**, and **output.txt** to the **/Submission_Folder**. I added the **/Documentation** folder and put the screenshots into it. I added/committed/pushed the changes on my local computer to the remote repo. Here is the directory on my local machine, which matches the remote repo:
+In
 #
-![](https://github.com/UMKC-APL-BigDataAnalytics/icp-2-boroshs/blob/master/Documentation/directory.png)
+![](https://github.com/UMKC-APL-BigDataAnalytics/icp-3-boroshs/blob/master/Documentation/directory.png)
